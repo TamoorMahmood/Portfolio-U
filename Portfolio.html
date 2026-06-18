@@ -1,0 +1,331 @@
+
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tamoor Mahmood | Web and Software Developer Portfolio</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        lavish: {
+                            dark: '#0B0F19',
+                            card: '#161D30',
+                            accent: '#10B981', /* Emerald */
+                            accentHover: '#059669',
+                            muted: '#94A3B8'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom subtle animations */
+        .gradient-text {
+            background: linear-gradient(135deg, #10B981 0%, #3B82F6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .glass-nav {
+            background: rgba(11, 15, 25, 0.8);
+            backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="bg-lavish-dark text-white font-sans antialiased selection:bg-lavish-accent selection:text-lavish-dark">
+
+    <!-- Navigation Bar -->
+    <nav class="fixed top-0 left-0 w-full z-50 glass-nav border-b border-gray-800 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#home" class="text-xl font-bold tracking-tight">
+                TM<span class="text-lavish-accent">.</span>
+            </a>
+            
+            <!-- Desktop Nav -->
+            <div class="hidden md:flex items-center space-x-8 text-sm font-medium text-gray-300">
+                <a href="#home" class="hover:text-lavish-accent transition-colors">Home</a>
+                <a href="#about" class="hover:text-lavish-accent transition-colors">About</a>
+                <a href="#experience" class="hover:text-lavish-accent transition-colors">Experience</a>
+                <a href="#projects" class="hover:text-lavish-accent transition-colors">Projects</a>
+                <a href="#contact" class="bg-lavish-accent text-lavish-dark px-5 py-2.5 rounded-full font-semibold hover:bg-lavish-accentHover transition-all shadow-lg shadow-emerald-500/20">Hire Me</a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="menu-btn" class="md:hidden text-gray-300 hover:text-white focus:outline-noneIcon">
+                <i class="fa-solid fa-bars text-xl"></i>
+            </button>
+        </div>
+        
+        <!-- Mobile Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-lavish-card border-b border-gray-800 px-6 py-4 space-y-3">
+            <a href="#home" class="block text-gray-300 hover:text-lavish-accent py-2">Home</a>
+            <a href="#about" class="block text-gray-300 hover:text-lavish-accent py-2">About</a>
+            <a href="#experience" class="block text-gray-300 hover:text-lavish-accent py-2">Experience</a>
+            <a href="#projects" class="block text-gray-300 hover:text-lavish-accent py-2">Projects</a>
+            <a href="#contact" class="block bg-lavish-accent text-lavish-dark text-center py-2.5 rounded-full font-semibold">Hire Me</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center pt-24 px-6 relative overflow-hidden">
+        <!-- Background decorative ambient lights -->
+        <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-blue-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-4xl text-center z-10">
+            <span class="text-lavish-accent uppercase tracking-widest text-xs font-bold bg-emerald-500/10 px-4 py-1.5 rounded-full inline-block mb-6">Available for New Opportunities</span>
+            <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight mb-6 leading-tight">
+                Hi, I'm <span class="gradient-text">Tamoor Mahmood</span> <br>
+                Crafting Scalable Web Experiences
+            </h1>
+            <p class="text-lg text-lavish-muted max-w-2xl mx-auto mb-10 leading-relaxed">
+                A versatile Full-Stack & Front-End Developer specializing in building robust, data-driven web applications from interface design to backend architecture.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#projects" class="w-full sm:w-auto bg-lavish-accent text-lavish-dark font-semibold px-8 py-4 rounded-xl hover:bg-lavish-accentHover transition-all shadow-xl shadow-emerald-500/10 text-center">
+                    View My Work
+                </a>
+                <a href="#contact" class="w-full sm:w-auto border border-gray-700 bg-gray-900/40 hover:bg-gray-800/60 font-semibold px-8 py-4 rounded-xl transition-all text-center">
+                    Let's Connect
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About & Skills Section -->
+    <section id="about" class="py-24 max-w-7xl mx-auto px-6 border-t border-gray-900">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+            <div class="lg:col-span-5">
+                <span class="text-lavish-accent font-semibold tracking-wider uppercase text-sm">Professional Summary</span>
+                <h2 class="text-3xl font-bold mt-2 mb-6">Bridging the gap between beautiful design & functional architecture.</h2>
+                <p class="text-lavish-muted leading-relaxed mb-6">
+                    With strong foundations in frontend aesthetics and backend logic, I specialize in engineering comprehensive corporate applications. Whether it's optimization of SQL databases or crafting modern responsive user interfaces, I focus on delivering clean, efficient code.
+                </p>
+                <div class="flex items-center space-x-4 text-sm text-gray-300">
+                    <div><i class="fa-solid fa-envelope text-lavish-accent mr-2"></i>tamoormahmood7867@gmail.com</div>
+                    <div>|</div>
+                    <div><i class="fa-solid fa-phone text-lavish-accent mr-2"></i>0310-5522246</div>
+                </div>
+            </div>
+            
+            <div class="lg:col-span-7 bg-lavish-card border border-gray-800 rounded-2xl p-8 shadow-xl">
+                <h3 class="text-xl font-bold mb-6 text-emerald-400"><i class="fa-solid fa-code mr-2"></i> Core Technologies</h3>
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-4">
+                    <!-- Tech Item -->
+                    <div class="bg-lavish-dark/50 border border-gray-800 p-4 rounded-xl flex items-center space-x-3">
+                        <i class="fa-brands fa-html5 text-orange-500 text-xl"></i>
+                        <span class="font-medium text-sm">HTML5</span>
+                    </div>
+                    <div class="bg-lavish-dark/50 border border-gray-800 p-4 rounded-xl flex items-center space-x-3">
+                        <i class="fa-brands fa-css3-alt text-blue-500 text-xl"></i>
+                        <span class="font-medium text-sm">CSS3</span>
+                    </div>
+                    <div class="bg-lavish-dark/50 border border-gray-800 p-4 rounded-xl flex items-center space-x-3">
+                        <i class="fa-brands fa-js text-yellow-500 text-xl"></i>
+                        <span class="font-medium text-sm">JavaScript</span>
+                    </div>
+                    <div class="bg-lavish-dark/50 border border-gray-800 p-4 rounded-xl flex items-center space-x-3">
+                        <i class="fa-brands fa-bootstrap text-purple-500 text-xl"></i>
+                        <span class="font-medium text-sm">Bootstrap</span>
+                    </div>
+                    <div class="bg-lavish-dark/50 border border-gray-800 p-4 rounded-xl flex items-center space-x-3">
+                        <i class="fa-solid fa-cubes text-blue-400 text-xl"></i>
+                        <span class="font-medium text-sm">ASP.NET</span>
+                    </div>
+                    <div class="bg-lavish-dark/50 border border-gray-800 p-4 rounded-xl flex items-center space-x-3">
+                        <i class="fa-solid fa-database text-teal-500 text-xl"></i>
+                        <span class="font-medium text-sm">SQL Server</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-24 bg-gradient-to-b from-lavish-dark to-gray-950 px-6">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-16">
+                <span class="text-lavish-accent font-semibold tracking-wider uppercase text-sm">The Journey</span>
+                <h2 class="text-3xl sm:text-4xl font-bold mt-2">Professional Experience</h2>
+            </div>
+
+            <!-- Timeline -->
+            <div class="relative border-l-2 border-gray-800 ml-4 md:ml-6 space-y-12">
+                <!-- Single Item -->
+                <div class="relative pl-8 md:pl-10">
+                    <!-- Timeline node icon -->
+                    <div class="absolute -left-[13px] top-1.5 bg-lavish-accent w-6 h-6 rounded-full border-4 border-lavish-dark flex items-center justify-center shadow-lg shadow-emerald-500/50"></div>
+                    
+                    <div class="bg-lavish-card border border-gray-800 p-6 sm:p-8 rounded-2xl shadow-xl transition-all hover:border-gray-700">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between mb-4 gap-2">
+                            <div>
+                                <h3 class="text-xl font-bold text-white">Web Developer / Front-End Developer</h3>
+                                <p class="text-lavish-accent font-medium mt-0.5">Falcon Holding Management LLC</p>
+                            </div>
+                            <span class="text-xs font-semibold px-3 py-1 bg-gray-800 text-gray-300 rounded-full self-start sm:self-center">
+                                Sep 2024 — Jun 2026
+                            </span>
+                        </div>
+                        <p class="text-lavish-muted text-sm leading-relaxed mb-4">
+                            Served as a dynamic developer driving both front-end aesthetics and core architectural features. Built enterprise-grade solutions matching exact corporate management needs while maximizing visual polish and database security.
+                        </p>
+                        <ul class="space-y-2 text-sm text-gray-300">
+                            <li class="flex items-start"><i class="fa-solid fa-circle-check text-lavish-accent mt-1 mr-3 text-xs"></i> Developed responsive cross-browser layout architectures using modern CSS frameworks and clean JavaScript.</li>
+                            <li class="flex items-start"><i class="fa-solid fa-circle-check text-lavish-accent mt-1 mr-3 text-xs"></i> Programmed secure operational server-side pipelines utilizing ASP.NET architecture.</li>
+                            <li class="flex items-start"><i class="fa-solid fa-circle-check text-lavish-accent mt-1 mr-3 text-xs"></i> Engineered complex database schemas and optimized data queries with structured SQL.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-24 max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16">
+            <span class="text-lavish-accent font-semibold tracking-wider uppercase text-sm">Featured Work</span>
+            <h2 class="text-3xl sm:text-4xl font-bold mt-2">Enterprise Software Systems</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <!-- Project 1 -->
+            <div class="bg-lavish-card border border-gray-800 rounded-2xl overflow-hidden shadow-xl flex flex-col justify-between group hover:border-emerald-500/30 transition-all duration-300">
+                <div class="p-8">
+                    <div class="w-12 h-12 bg-emerald-500/10 rounded-xl flex items-center justify-center text-lavish-accent text-xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-chart-pie"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">Budget Tracking Platform</h3>
+                    <p class="text-lavish-muted text-sm leading-relaxed mb-6">
+                        Designed and engineered a high-fidelity dashboard for corporate financial forecasting. Provides structural tracking systems allowing administrators to audit operational spending, generate fiscal logs, and visualize analytics pipelines seamlessly.
+                    </p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-xs px-3 py-1 bg-lavish-dark border border-gray-800 rounded-md text-gray-400">ASP.NET</span>
+                        <span class="text-xs px-3 py-1 bg-lavish-dark border border-gray-800 rounded-md text-gray-400">SQL Server</span>
+                        <span class="text-xs px-3 py-1 bg-lavish-dark border border-gray-800 rounded-md text-gray-400">Bootstrap</span>
+                        <span class="text-xs px-3 py-1 bg-lavish-dark border border-gray-800 rounded-md text-gray-400">JavaScript</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="bg-lavish-card border border-gray-800 rounded-2xl overflow-hidden shadow-xl flex flex-col justify-between group hover:border-emerald-500/30 transition-all duration-300">
+                <div class="p-8">
+                    <div class="w-12 h-12 bg-blue-500/10 rounded-xl flex items-center justify-center text-blue-400 text-xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-users-gear"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">HR Management System</h3>
+                    <p class="text-lavish-muted text-sm leading-relaxed mb-6">
+                        A centralized platform explicitly designed for corporate employee workflows. Integrates structured tools to handle complete employee lifecycle documentation, records tracking, data queries, and modern intuitive frontend user access logs.
+                    </p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-xs px-3 py-1 bg-lavish-dark border border-gray-800 rounded-md text-gray-400">ASP.NET</span>
+                        <span class="text-xs px-3 py-1 bg-lavish-dark border border-gray-800 rounded-md text-gray-400">SQL Server</span>
+                        <span class="text-xs px-3 py-1 bg-lavish-dark border border-gray-800 rounded-md text-gray-400">HTML5/CSS3</span>
+                        <span class="text-xs px-3 py-1 bg-lavish-dark border border-gray-800 rounded-md text-gray-400">JavaScript</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 bg-gradient-to-t from-lavish-dark to-gray-950 px-6 border-t border-gray-900">
+        <div class="max-w-5xl mx-auto bg-lavish-card border border-gray-800 rounded-3xl p-8 sm:p-12 shadow-2xl relative overflow-hidden">
+            <div class="absolute -right-24 -bottom-24 w-72 h-72 bg-emerald-500/10 rounded-full blur-3xl"></div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 relative z-10">
+                <div class="lg:col-span-5 flex flex-col justify-between">
+                    <div>
+                        <span class="text-lavish-accent font-semibold tracking-wider uppercase text-sm">Contact</span>
+                        <h2 class="text-3xl font-bold mt-2 mb-4">Let's build something exceptional.</h2>
+                        <p class="text-lavish-muted text-sm leading-relaxed mb-8">
+                            Ready to integrate scalable systems or striking layouts into your business pipeline? Get in touch today.
+                        </p>
+                    </div>
+                    
+                    <div class="space-y-4">
+                        <a href="mailto:tamoormahmood7867@gmail.com" class="flex items-center space-x-4 p-4 bg-lavish-dark/60 border border-gray-800 rounded-xl hover:border-lavish-accent transition-all group">
+                            <i class="fa-solid fa-envelope text-lavish-accent text-lg group-hover:scale-110 transition-transform"></i>
+                            <div>
+                                <p class="text-xs text-lavish-muted font-medium">Email Me Directly</p>
+                                <p class="text-sm font-semibold text-white">tamoormahmood7867@gmail.com</p>
+                            </div>
+                        </a>
+                        <a href="tel:03105522246" class="flex items-center space-x-4 p-4 bg-lavish-dark/60 border border-gray-800 rounded-xl hover:border-lavish-accent transition-all group">
+                            <i class="fa-solid fa-phone text-lavish-accent text-lg group-hover:scale-110 transition-transform"></i>
+                            <div>
+                                <p class="text-xs text-lavish-muted font-medium">Call / WhatsApp</p>
+                                <p class="text-sm font-semibold text-white">0310-5522246</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Simple contact form handler -->
+                <div class="lg:col-span-7">
+                    <form class="space-y-4" action="mailto:tamoormahmood7867@gmail.com" method="post" enctype="text/plain">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-semibold uppercase tracking-wider text-gray-400 mb-2">Your Name</label>
+                                <input type="text" required class="w-full bg-lavish-dark border border-gray-800 rounded-xl px-4 py-3.5 text-sm text-white focus:outline-none focus:border-lavish-accent transition-colors">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold uppercase tracking-wider text-gray-400 mb-2">Email Address</label>
+                                <input type="email" required class="w-full bg-lavish-dark border border-gray-800 rounded-xl px-4 py-3.5 text-sm text-white focus:outline-none focus:border-lavish-accent transition-colors">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold uppercase tracking-wider text-gray-400 mb-2">Subject</label>
+                            <input type="text" required class="w-full bg-lavish-dark border border-gray-800 rounded-xl px-4 py-3.5 text-sm text-white focus:outline-none focus:border-lavish-accent transition-colors">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold uppercase tracking-wider text-gray-400 mb-2">Message</label>
+                            <textarea rows="4" required class="w-full bg-lavish-dark border border-gray-800 rounded-xl px-4 py-3.5 text-sm text-white focus:outline-none focus:border-lavish-accent transition-colors resize-none"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-lavish-accent text-lavish-dark font-bold py-4 rounded-xl hover:bg-lavish-accentHover transition-colors shadow-lg shadow-emerald-500/10">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 text-center text-xs text-lavish-muted border-t border-gray-900">
+        <p>&copy; 2026 Tamoor Mahmood. Manufactured with precision.</p>
+    </footer>
+
+    <!-- Simple Menu Toggle Script -->
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close menu on link click
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
